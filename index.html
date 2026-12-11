@@ -93,10 +93,6 @@ h2{font-size:clamp(28px,3.8vw,40px);line-height:1.12;font-weight:700;max-width:7
 .grid{display:grid;gap:20px}
 @media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
 
-/* problem */
-.problem p{max-width:640px}
-.quote{border-left:3px solid var(--brand);padding-left:18px;color:var(--navy);font-size:19px;font-weight:500;margin-top:22px;max-width:640px}
-
 /* plan */
 .steps{margin-top:32px}
 .step{padding-top:16px;border-top:2px solid var(--line)}
@@ -133,43 +129,18 @@ h2{font-size:clamp(28px,3.8vw,40px);line-height:1.12;font-weight:700;max-width:7
 @media(max-width:600px){.fitbox{padding:26px}}
 
 /* ai workflows */
-.ailede{max-width:640px}
-.aiflow{margin-top:32px;border-top:1px solid var(--line)}
-.flowhead{display:none}
-.flow{display:grid;gap:10px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
-.flow h3{font-size:17px}
-.flow p{font-size:15.5px}
-.flow .lbl{display:block;font:600 12px/1.3 Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
-@media(min-width:760px){
-  .flowhead,.flow{grid-template-columns:180px 1fr 1fr}
-  .flowhead{display:grid;gap:10px 32px;padding:12px 0;border-bottom:1px solid var(--line);font:600 12px/1.3 Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-  .flow .lbl{display:none}
-}
-.airules{margin-top:56px}
-.airules h3.rh{font-size:22px;margin-bottom:4px}
-.tags.light li{background:#fff;border:1px solid var(--line);color:var(--navy)}
-.stack{margin-top:40px}
-.stack h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}
+.ailede{max-width:640px;margin-bottom:8px}
+.ailede+.steps{margin-top:28px}
 
 /* testimonials */
-.thead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
-.thead h2{margin-bottom:0}
-.tctl{display:flex;gap:8px}
-.tbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font:600 20px/1 Inter,sans-serif;cursor:pointer;display:grid;place-items:center;transition:border-color .15s,opacity .15s}
-.tbtn:hover:not(:disabled){border-color:var(--navy)}
-.tbtn:disabled{opacity:.35;cursor:default}
-.tbtn:focus-visible,.ttrack:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:12px}
-.ttrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 22px;margin-top:28px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.ttrack::-webkit-scrollbar{display:none}
-.tcard{flex:0 0 88%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
-@media(min-width:700px){.tcard{flex-basis:calc((100% - 20px)/2)}}
-@media(min-width:1000px){.tcard{flex-basis:calc((100% - 40px)/3)}}
+.tgrid{margin-top:32px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
 .tcard .rel{font:600 12px/1.3 Inter,sans-serif;color:var(--brand);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
 .tcard blockquote{margin:0;flex:1;color:var(--navy);font-size:16.5px;line-height:1.6}
 .tcard .who{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .tcard .who b{display:block;color:var(--navy);font-size:15.5px}
 .tcard .who span{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin-top:2px}
-.tnote{margin-top:4px;font-size:14.5px;color:var(--muted)}
+.tnote{margin-top:18px;font-size:14.5px;color:var(--muted)}
 
 /* hero headshot */
 .herogrid{display:grid;gap:24px;align-items:center}
@@ -208,9 +179,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <a href="#wins">Results</a>
       <a href="#ai">AI workflows</a>
       <a href="#experience">Experience</a>
-      <a href="#fit">What I'm looking for</a>
       <a href="#about">About</a>
-      <a href="https://www.linkedin.com/in/scottpatrickmiller/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="pill" href="#contact">Contact</a>
     </div>
   </div>
@@ -220,9 +189,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap">
     <div class="herogrid">
       <div class="herotext">
-        <p class="eyebrow">B2B Marketing Leader &middot; Inbound Pipeline, Demand Gen, Sales Alignment</p>
+        <p class="eyebrow">B2B Marketing Leader &middot; Inbound Pipeline and Demand Gen</p>
         <h1>More qualified pipeline from the budget you already have.</h1>
-        <p class="bio">I'm Scott Miller, VP of GTM Operations at Rocketship. I build inbound demand for B2B sales teams: paid search, CRO, ABM and lifecycle programs, with Sales agreeing on what counts as qualified and Finance seeing what each dollar returned. 10+ years across agency, in-house and my own fractional practice.</p>
+        <p class="bio">I'm Scott Miller, VP of GTM Operations at Rocketship. I build inbound pipeline for B2B sales teams: paid search, CRO, ABM and lifecycle, with Sales and Finance on one scoreboard. 10+ years across agency, in-house and my own fractional practice.</p>
         <div class="btns">
           <a class="btn primary" href="#contact">Start a conversation <span class="arr">&rsaquo;</span></a>
           <a class="btn ghost" href="#wins">See results <span class="arr">&rsaquo;</span></a>
@@ -242,50 +211,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </div>
 
-<section class="problem">
-  <div class="wrap">
-    <p class="eyebrow">The problem</p>
-    <h2>Most marketing teams can't prove what they earned.</h2>
-    <p>Budgets grow. Dashboards multiply. Leadership still asks the same question: what did we get for it? Last-touch reports hand the credit to brand search. A fast SMB motion and a slow Mid-Market buying committee get judged on one scoreboard. Sales and marketing argue over lead quality, and more volume just buries the reps.</p>
-    <p class="quote">You shouldn't have to guess which half of your budget is working.</p>
-  </div>
-</section>
-
-<section class="soft">
-  <div class="wrap">
-    <p class="eyebrow">How I work</p>
-    <h2>A clear plan, tied to numbers the CFO cares about.</h2>
-    <div class="grid g4 steps">
-      <div class="step"><span class="n">01</span><h3>Audit</h3><p>Find where spend leaks and where pipeline actually comes from.</p></div>
-      <div class="step"><span class="n">02</span><h3>Align</h3><p>Agree with Sales on what counts as qualified, where it routes and how fast. One scoreboard.</p></div>
-      <div class="step"><span class="n">03</span><h3>Build</h3><p>Fix the funnel we already pay for, launch the programs, automate the busywork.</p></div>
-      <div class="step"><span class="n">04</span><h3>Report</h3><p>Show pipeline and closed-won by segment, test before moving budget, then double down.</p></div>
-    </div>
-  </div>
-</section>
-
 <section id="wins">
   <div class="wrap">
     <p class="eyebrow">Results</p>
     <h2>Selected wins.</h2>
-    <div class="grid g3 wins">
+    <div class="grid g2 wins">
       <div class="win">
         <span class="co">Rocketship &middot; ABM, regulated B2B</span>
         <div class="big">2x</div>
         <span class="bigl">lead-magnet conversion in 30 days</span>
-        <p>Ran the full-funnel program for a CMMC/cybersecurity client: sequences to the buying group, paid search, LinkedIn, retargeting and YouTube, plus sales feedback loops and leadership dashboards by company size.</p>
-      </div>
-      <div class="win">
-        <span class="co">Rocketship &middot; Paid media</span>
-        <div class="big">&minus;26% CPA</div>
-        <span class="bigl">7.51% conversion rate</span>
-        <p>Ran 30+ paid media accounts and an $800K budget over 18 months at an 8:1 ROAS.</p>
-      </div>
-      <div class="win">
-        <span class="co">Rocketship &middot; Pricing strategy</span>
-        <div class="big">+15%</div>
-        <span class="bigl">qualified lead volume</span>
-        <p>As VP of Growth, led a company-wide pricing initiative that added 9% to ARR.</p>
+        <p>Ran the full-funnel program for a CMMC/cybersecurity client, with sales feedback loops and leadership dashboards by company size.</p>
       </div>
       <div class="win">
         <span class="co">Rocketship &middot; HubSpot and inbound</span>
@@ -297,7 +232,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <span class="co">Concordia Supply &middot; Ecommerce</span>
         <div class="big">$2.2M</div>
         <span class="bigl">YoY revenue added by email</span>
-        <p>Ran 12 million emails a year. Turned $350K in Google and Amazon PPC into $2.8M in sales. Raised site conversion 1.5% and revenue 15%.</p>
+        <p>Ran 12 million emails a year. Turned $350K in Google and Amazon PPC into $2.8M in sales.</p>
       </div>
       <div class="win">
         <span class="co">Inspire Charter Schools &middot; Growth</span>
@@ -313,58 +248,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap">
     <p class="eyebrow">AI in my workflow</p>
     <h2>AI does the first draft. I own the number.</h2>
-    <p class="ailede">I use AI every day, in my day job and across my own client accounts. It's wired into content, reporting, ad reviews, and store maintenance. Anything that goes out under my name gets read and approved by me first. Here's what runs where.</p>
-
-    <div class="aiflow">
-      <div class="flowhead"><span>Workflow</span><span>What runs on AI</span><span>What stays with me</span></div>
-
-      <div class="flow">
-        <h3>Blog content</h3>
-        <div><span class="lbl">What runs on AI</span><p>Drafts each post from the client's brief and published log, then runs four passes: voice edit, adversarial edit, a second voice edit, and a fact-check. A post that can't be verified is held, not patched.</p></div>
-        <div><span class="lbl">What stays with me</span><p>Topic choice and final approval. I pick from proposed options, and every post gets my read before it publishes.</p></div>
-      </div>
-
-      <div class="flow">
-        <h3>Monthly client reporting</h3>
-        <div><span class="lbl">What runs on AI</span><p>Pulls results from Shopify, Analytics, Search Console, and Google Business Profile, then drafts each client's update in the channel that client actually reads, email or text.</p></div>
-        <div><span class="lbl">What stays with me</span><p>Review and send. The numbers come from the platforms, not the model, and nothing sends on its own.</p></div>
-      </div>
-
-      <div class="flow">
-        <h3>Paid media reviews</h3>
-        <div><span class="lbl">What runs on AI</span><p>Weekly Google Ads and Meta Ads reviews: tracking health, search terms, pacing, frequency, creative fatigue. It also flags ads still spending on sold-out products.</p></div>
-        <div><span class="lbl">What stays with me</span><p>Every change. Reviews are read-only, and recommendations go into an approval queue.</p></div>
-      </div>
-
-      <div class="flow">
-        <h3>Ecommerce operations</h3>
-        <div><span class="lbl">What runs on AI</span><p>Weekly product feed cleanup so Google Merchant Center and Meta stop disapproving listings. Friday email drafts built from live inventory and the store's latest video.</p></div>
-        <div><span class="lbl">What stays with me</span><p>Judgment calls. Titles, junk listings, and anything ambiguous go to a review queue instead of auto-applying. Emails are drafted, never sent.</p></div>
-      </div>
-
-      <div class="flow">
-        <h3>Tracking and measurement</h3>
-        <div><span class="lbl">What runs on AI</span><p>Audits GA4, Google Tag Manager, and Google Ads conversions for double counting, missing events, and import errors.</p></div>
-        <div><span class="lbl">What stays with me</span><p>Sign-off on fixes. Changes are approval-gated and tested before I trust the data.</p></div>
-      </div>
-    </div>
-
-    <div class="airules">
-      <h3 class="rh">The rules it runs under.</h3>
-      <div class="grid g4 steps">
-        <div class="step"><span class="n">01</span><h3>Draft, then approve</h3><p>Nothing sends or publishes under my name until I've read it.</p></div>
-        <div class="step"><span class="n">02</span><h3>Facts only</h3><p>No invented numbers, no placeholders. If a claim can't be sourced, the work stops.</p></div>
-        <div class="step"><span class="n">03</span><h3>Client voice first</h3><p>Each client gets a voice profile built from their real writing. Generic AI copy gets edited out.</p></div>
-        <div class="step"><span class="n">04</span><h3>Read before write</h3><p>Anything that touches a live account starts read-only.</p></div>
-      </div>
-    </div>
-
-    <div class="stack">
-      <h3>What I build on</h3>
-      <ul class="tags light">
-        <li>Claude</li><li>MCP connectors</li><li>Custom skills</li><li>Scheduled tasks</li>
-        <li>Shopify</li><li>Google Ads</li><li>Meta Ads</li><li>GA4 and GTM</li>
-      </ul>
+    <p class="ailede">I use AI daily across content, reporting, ad reviews and store maintenance. Nothing goes out under my name until I've read it.</p>
+    <div class="grid g3 steps">
+      <div class="step"><h3>Content</h3><p>Blog posts drafted from each client's brief, then run through four editing and fact-check passes. A post that can't be verified is held.</p></div>
+      <div class="step"><h3>Reporting and ad reviews</h3><p>Results come from the platforms, not the model. Weekly Google and Meta reviews go into an approval queue, and every change is mine to sign off.</p></div>
+      <div class="step"><h3>Ecommerce and tracking</h3><p>Feed cleanup, GA4 and Tag Manager audits, and email drafts. Ambiguous calls go to review instead of auto-applying.</p></div>
     </div>
   </div>
 </section>
@@ -376,11 +264,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="roles">
       <div class="role"><span class="yr">2025 &ndash; Present</span><div><h3>VP of GTM Operations</h3><span class="org">Rocketship</span><p>Lead GTM operations: AI automation and team training across the business.</p></div></div>
       <div class="role"><span class="yr">2023 &ndash; 2025</span><div><h3>VP of Growth</h3><span class="org">Rocketship</span><p>Led pricing strategy, inbound lead generation, and HubSpot CRM enablement.</p></div></div>
-      <div class="role"><span class="yr">2024 &ndash; Present</span><div><h3>Fractional CMO</h3><span class="org">Independent</span><p>Own marketing strategy and execution for a portfolio of small businesses: Google Ads, SEO, email, and content.</p></div></div>
-      <div class="role"><span class="yr">2022 &ndash; 2023</span><div><h3>Senior Account Manager</h3><span class="org">KlientBoost</span><p>Performance marketing strategy, reporting, and QBRs for client accounts.</p></div></div>
-      <div class="role"><span class="yr">2021 &ndash; 2022</span><div><h3>Director of Growth Marketing</h3><span class="org">Rocketship</span><p>Set paid media strategy and managed a team of direct reports.</p></div></div>
-      <div class="role"><span class="yr">2017 &ndash; 2021</span><div><h3>Marketing &amp; Ecommerce Manager</h3><span class="org">Concordia Supply</span><p>Paid search, email, and Amazon. Launched a new brand on Amazon to 1,000+ reviews.</p></div></div>
-      <div class="role"><span class="yr">2015 &ndash; 2017</span><div><h3>School Growth &amp; Marketing Administrator</h3><span class="org">Inspire Charter Schools</span><p>Built and ran the marketing function through rapid enrollment growth.</p></div></div>
+      <div class="role"><span class="yr">2024 &ndash; Present</span><div><h3>Fractional CMO</h3><span class="org">Independent</span><p>Marketing strategy and execution for a portfolio of small businesses.</p></div></div>
+      <div class="role"><span class="yr">2022 &ndash; 2023</span><div><h3>Senior Account Manager</h3><span class="org">KlientBoost</span></div></div>
+      <div class="role"><span class="yr">2021 &ndash; 2022</span><div><h3>Director of Growth Marketing</h3><span class="org">Rocketship</span></div></div>
+      <div class="role"><span class="yr">2017 &ndash; 2021</span><div><h3>Marketing &amp; Ecommerce Manager</h3><span class="org">Concordia Supply</span></div></div>
+      <div class="role"><span class="yr">2015 &ndash; 2017</span><div><h3>School Growth &amp; Marketing Administrator</h3><span class="org">Inspire Charter Schools</span></div></div>
       <div class="role"><span class="yr">2015</span><div><h3>BA, Communications</h3><span class="org">Pepperdine University</span></div></div>
     </div>
   </div>
@@ -388,29 +276,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <section class="soft" id="recommendations">
   <div class="wrap">
-    <div class="thead">
-      <div>
-        <p class="eyebrow">Recommendations</p>
-        <h2>In their words.</h2>
-      </div>
-      <div class="tctl">
-        <button class="tbtn" id="tPrev" type="button" aria-label="Previous recommendation">&lsaquo;</button>
-        <button class="tbtn" id="tNext" type="button" aria-label="Next recommendation">&rsaquo;</button>
-      </div>
-    </div>
-    <p class="tnote">From recommendations on my <a href="https://www.linkedin.com/in/scottpatrickmiller/" target="_blank" rel="noopener">LinkedIn profile</a>.</p>
-
-    <div class="ttrack" id="tTrack" role="region" aria-roledescription="carousel" aria-label="Recommendations from colleagues and clients" tabindex="0">
-      <article class="tcard">
-        <span class="rel">Managed me directly</span>
-        <blockquote>&ldquo;Scott Miller's unique skillset is unmatched. He was able to take our struggling organization in a short period of time and create value for not only my team but also our organization.&rdquo;</blockquote>
-        <div class="who"><b>Sam Stiles</b><span>Demand Gen</span></div>
-      </article>
-      <article class="tcard">
-        <span class="rel">Senior to me at KlientBoost</span>
-        <blockquote>&ldquo;Scott acted as a fractional CMO for clients of all sizes, and his customer service skills were top-notch.&rdquo;</blockquote>
-        <div class="who"><b>Tyler Mabery</b><span>Sr. Director of Digital Experience, LaserAway</span></div>
-      </article>
+    <p class="eyebrow">Recommendations</p>
+    <h2>In their words.</h2>
+    <div class="grid g3 tgrid">
       <article class="tcard">
         <span class="rel">Reported to me directly</span>
         <blockquote>&ldquo;Scott was an incredible leader to work under during my time at Rocketship. He has a rare talent for balancing big-picture growth strategy with day-to-day client needs, and he consistently created an environment where everyone on the team felt supported and challenged.&rdquo;</blockquote>
@@ -418,35 +286,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       </article>
       <article class="tcard">
         <span class="rel">Client</span>
-        <blockquote>&ldquo;He is not afraid to challenge the status quo and goes above and beyond for his customers.&rdquo;</blockquote>
-        <div class="who"><b>Charmaine Waddell</b><span>Partner/CMO, Typing Agent &amp; Yeti Academy</span></div>
-      </article>
-      <article class="tcard">
-        <span class="rel">Client</span>
         <blockquote>&ldquo;Scott is endlessly client-focused, detail oriented, and an amazing strategic partner. &hellip; Scott has a great eye for marketing strategy, and I highly recommend working with him.&rdquo;</blockquote>
         <div class="who"><b>Spencer Kelty</b><span>AI &amp; Cybersecurity Product Marketing Leader</span></div>
-      </article>
-      <article class="tcard">
-        <span class="rel">Client, HubSpot</span>
-        <blockquote>&ldquo;Working with Scott was a great experience. He was always quick, efficient, and a pleasure to communicate with. &hellip; We partnered with Scott for both implementation as well as one on one training of HubSpot.&rdquo;</blockquote>
-        <div class="who"><b>Colleen Gray</b><span>Information Systems and Business Leader</span></div>
       </article>
       <article class="tcard">
         <span class="rel">Worked on the same team</span>
         <blockquote>&ldquo;When Scott is involved everyone is aligned on the goal, the right things get done and the needle moves.&rdquo;</blockquote>
         <div class="who"><b>Tony Lael</b></div>
       </article>
-      <article class="tcard">
-        <span class="rel">Worked on the same team</span>
-        <blockquote>&ldquo;Scott's a fantastic teammate and strategist. From technical details on google to paid social he was stellar at guiding teams to hit client goals quarter to quarter.&rdquo;</blockquote>
-        <div class="who"><b>Matt Martinez</b><span>Head of Growth, Unbox</span></div>
-      </article>
-      <article class="tcard">
-        <span class="rel">Client at KlientBoost</span>
-        <blockquote>&ldquo;While a lot of agencies can become complacent, Scott remained proactive in suggesting ways to consistently grow.&rdquo;</blockquote>
-        <div class="who"><b>Dusty Schroeder</b><span>Co-Founder, Cowork Health</span></div>
-      </article>
     </div>
+    <p class="tnote">From recommendations on my <a href="https://www.linkedin.com/in/scottpatrickmiller/" target="_blank" rel="noopener">LinkedIn profile</a>.</p>
   </div>
 </section>
 
@@ -455,21 +304,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="fitbox">
       <p class="eyebrow" style="color:var(--cyan)">What I'm looking for</p>
       <h2>A Director role that owns inbound pipeline for the sales team.</h2>
-      <p class="lede">Full-time and remote. I fit B2B companies with a real inbound engine and sales teams that need more qualified pipeline: fast SMB deals, Mid-Market buying groups, and one scoreboard Sales and Finance both trust. I've led teams of up to six. I still run a small fractional practice, so I stay close to the actual work.</p>
+      <p class="lede">Full-time and remote, at a B2B company with a real inbound engine and a sales team that needs more qualified pipeline. I've led teams of up to six and still run a small fractional practice, so I stay close to the work.</p>
       <div class="grid g2" style="gap:30px">
         <div>
           <h3>Where I specialize</h3>
           <ul class="tags">
             <li>Inbound demand gen</li><li>Paid search</li><li>CRO</li><li>ABM</li>
-            <li>Lead routing and SLAs</li><li>Attribution</li><li>HubSpot</li><li>Lifecycle and email</li>
-            <li>SEO</li><li>Team leadership</li><li>AI enablement</li>
+            <li>Attribution</li><li>HubSpot</li><li>AI enablement</li>
           </ul>
         </div>
         <div>
           <h3>Industries</h3>
           <ul class="tags">
-            <li>SaaS</li><li>Cybersecurity</li><li>MSPs</li><li>Government tech</li>
-            <li>Private credit and real estate</li><li>Manufacturing</li><li>Ecommerce</li><li>Education</li>
+            <li>SaaS</li><li>Cybersecurity</li><li>MSPs</li><li>Government tech</li><li>Ecommerce</li>
           </ul>
         </div>
       </div>
@@ -484,9 +331,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="about">
       <figure class="photos"><img src="images/scott-family.jpg" width="1000" height="1333" loading="lazy" alt="Scott with his family in front of their home on Halloween, dressed as Star Wars characters"></figure>
       <div class="aboutcopy">
-        <p>I'm a husband and a dad. I've been married for 10 years, and we have three kids.</p>
+        <p>Married 10 years, three kids.</p>
         <p>I love Chipotle and I love John Mayer. No notes on either.</p>
-        <p>If you want to talk marketing or music, I'm in.</p>
       </div>
     </div>
   </div>
@@ -495,7 +341,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section class="cta" id="contact">
   <div class="wrap">
     <h2>Need more pipeline your sales team can close?</h2>
-    <p>Let's talk about what you need to hit next year's number. Resume and references on request.</p>
+    <p>Resume and references on request.</p>
     <div class="btns">
       <a class="btn primary" href="mailto:scottpmiller9@gmail.com?subject=Marketing%20leadership%20role">Email me <span class="arr">&rsaquo;</span></a>
       <a class="btn line" href="https://www.linkedin.com/in/scottpatrickmiller/" target="_blank" rel="noopener">LinkedIn <span class="arr">&rsaquo;</span></a>
@@ -509,13 +355,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <script>
 (function(){var n=document.getElementById('nav');function s(){n.classList.toggle('solid',window.scrollY>40)}s();window.addEventListener('scroll',s,{passive:true})})();
-(function(){var t=document.getElementById('tTrack'),p=document.getElementById('tPrev'),n=document.getElementById('tNext');if(!t||!p||!n)return;
-var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-function step(){var c=t.querySelector('.tcard');return c?c.getBoundingClientRect().width+20:300}
-function go(d){t.scrollBy({left:d*step(),behavior:rm?'auto':'smooth'})}
-function upd(){p.disabled=t.scrollLeft<4;n.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4}
-p.addEventListener('click',function(){go(-1)});n.addEventListener('click',function(){go(1)});
-t.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd()})();
 </script>
 </body>
 </html>
